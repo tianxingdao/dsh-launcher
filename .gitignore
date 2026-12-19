@@ -1,0 +1,8 @@
+# 运行时产生的文件
+*.log
+*.bak
+launcher.json
+interfaces.txt
+_dsh-update-*
+_dsh-launcher-*
+_t.err
